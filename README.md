@@ -26,15 +26,56 @@ An intelligent retail assistant focused on business insights, operational questi
 
 Natural-language analytics experiences that help users explore data through conversational questions.
 
-## Suggested Structure
+## Future AI Projects
+
+A practical roadmap for building reliable, measurable, and production-ready AI systems.
+
+### 1. Production RAG Application
+
+Build a domain-specific Ask My Docs system with hybrid retrieval, BM25 and vector search, reranking, citation enforcement, and CI-gated evaluation.
+
+Feature tags: `RAG` `Hybrid Search` `BM25` `Vector Search` `Reranking` `Citations` `Ragas` `Evaluation`
+
+### 2. Local SLM Application with Ollama
+
+Run language models locally, compare multiple models on the same hardware, and document the trade-offs between quality, speed, privacy, and cost.
+
+Feature tags: `Ollama` `SLM` `Local AI` `FastAPI` `Pydantic` `Offline Inference` `Benchmarking`
+
+### 3. AI Monitoring and Observability
+
+Add tracing, latency tracking, cost-per-request, quality metrics, prompt versioning, and regression gates to an AI application.
+
+Feature tags: `Observability` `Tracing` `p50/p95 Latency` `Cost Tracking` `LLM Evals` `Langfuse` `OpenTelemetry`
+
+### 4. Fine-Tuning with LoRA and DPO
+
+Fine-tune a model for structured extraction or tool calling using LoRA or QLoRA, then measure the improvement with supervised and preference tuning.
+
+Feature tags: `Fine-Tuning` `LoRA` `QLoRA` `DPO` `SFT` `Hugging Face` `Model Evaluation`
+
+### 5. Real-Time Multimodal AI Application
+
+Build a voice or streaming assistant with a measurable latency budget, graceful degradation, timeout handling, and a responsive user experience.
+
+Feature tags: `Multimodal AI` `Voice Agent` `Streaming` `WebSockets` `ASR` `TTS` `Pipecat` `Latency`
+
+## Suggested Future Structure
 
 ```text
 projects/
-+-- copilot-studio/
-+-- azure-functions/
-+-- azure-databricks/
-+-- retail-iq-agent/
-+-- databricks-genie/
++-- completed/
+|   +-- copilot-studio/
+|   +-- azure-functions/
+|   +-- azure-databricks/
+|   +-- retail-iq-agent/
+|   +-- databricks-genie/
++-- future/
+    +-- production-rag-application/
+    +-- local-slm-ollama/
+    +-- ai-observability/
+    +-- fine-tuning-lora-dpo/
+    +-- realtime-multimodal-ai/
 
 docs/
 +-- architecture/
@@ -56,6 +97,7 @@ tests/
 - Python
 - Microsoft Azure
 - Data engineering and analytics
+- Local and multimodal AI
 
 ## Documentation Standard
 
@@ -72,7 +114,7 @@ Each solution should include:
 
 ## Status
 
-Completed solutions portfolio. Project documentation and implementation assets will be added incrementally through small, traceable commits.
+Completed solutions portfolio with a five-project AI engineering roadmap. Implementation assets will be added incrementally through small, traceable commits.
 
 ## Author
 
